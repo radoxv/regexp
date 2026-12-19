@@ -1,0 +1,8 @@
+drift = "0.3"
+profile = "regexp-api@1"
+
+[schema.when]
+operation = { type = "string" }
+
+[schema.then]
+observed = { type = "string", ptr = "/observed" }

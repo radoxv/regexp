@@ -1,0 +1,77 @@
+drift = "0.3"
+id = "regexp-core"
+intent = "Bound RE2-subset compilation and match execution with explicit policies, stable rejection codes, byte-indexed results, and transactional caller buffers."
+
+[use]
+profile = "regexp-api@1"
+
+[scope]
+surface = "regexp"
+writes = []
+reads = []
+indirect = "unknown"
+
+[bind]
+code = [
+  "regexp.v", "syntax.v", "hir.v", "utf8.v", "utf8range.v", "compiler.v", "pikevm.v", "cursor.v",
+]
+
+[cases.compile-rejects-unset-policy-and-zero-limits]
+at = ["unit"]
+writes = []
+when.operation = "policy"
+then.observed = "274004,274003"
+
+[cases.compile-rejects-non-linear-and-unsupported-syntax]
+at = ["unit"]
+writes = []
+when.operation = "syntax"
+then.observed = "274002,274002,274002,274002,274002,274002,274002,274001,274001,274001"
+
+[cases.compile-enforces-peak-arena-and-multiplicative-nfa-limits]
+at = ["unit"]
+writes = []
+when.operation = "compile-budget"
+then.observed = "274005,274005"
+
+[cases.leftmost-first-and-anchor-both-semantics]
+at = ["unit"]
+writes = []
+when.operation = "priority"
+then.observed = "0:1,0:2"
+
+[cases.captures-nullable-loops-and-transactional-dst]
+at = ["unit"]
+writes = []
+when.operation = "captures"
+then.observed = "0:0,0:0,-1:-1,0:1,274015"
+
+[cases.strict-utf8-full-validation-and-start-boundary]
+at = ["unit"]
+writes = []
+when.operation = "utf8"
+then.observed = "274007,274008"
+
+[cases.ascii-case-fold-before-negate-and-posix-space-vs-s]
+at = ["unit"]
+writes = []
+when.operation = "classes"
+then.observed = "false,false,false,true,2:2,3:3"
+
+[cases.cursor-find-next-empty-match-utf8-advancement-and-context]
+at = ["unit"]
+writes = []
+when.operation = "cursor"
+then.observed = "0:0,2:2,1:1,-1:-1,2:2"
+
+[cases.linear-redos-immunity-and-budget-exactness]
+at = ["unit"]
+writes = []
+when.operation = "work"
+then.observed = "true,274006,true,274006"
+
+[cases.cooperative-cancel-deadline-and-workspace-rebind-reuse]
+at = ["unit"]
+writes = []
+when.operation = "context"
+then.observed = "274011,274012,274010,0:1"

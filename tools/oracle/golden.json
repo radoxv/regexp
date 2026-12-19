@@ -1,0 +1,2152 @@
+[
+  {
+    "request": {
+      "pattern": "",
+      "text": "",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0
+      ],
+      "both": [
+        0,
+        0
+      ],
+      "anchored": [
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "7c61",
+      "text": "616261",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "617c6162",
+      "text": "6162",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [
+        0,
+        2
+      ],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "617c6162",
+      "text": "7a6162",
+      "domain": "A",
+      "start": 1,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        1,
+        2
+      ],
+      "both": [
+        1,
+        3
+      ],
+      "anchored": [
+        1,
+        2
+      ],
+      "all": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "612e2a7a7c61",
+      "text": "6161616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "612a",
+      "text": "61c3a9",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c422e",
+      "text": "78c3a9",
+      "domain": "A",
+      "start": 1,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c4161",
+      "text": "6161",
+      "domain": "A",
+      "start": 1,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f6d295e61",
+      "text": "780a61",
+      "domain": "A",
+      "start": 2,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        2,
+        3
+      ],
+      "both": [
+        2,
+        3
+      ],
+      "anchored": [
+        2,
+        3
+      ],
+      "all": [
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f6d2924",
+      "text": "610d0a",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        2,
+        2
+      ],
+      "both": [],
+      "anchored": [],
+      "all": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f733a2e297b327d24",
+      "text": "c3a9f09f9089",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        6
+      ],
+      "both": [
+        0,
+        6
+      ],
+      "anchored": [
+        0,
+        6
+      ],
+      "all": [
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "c3a924",
+      "text": "3031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839303132333435363738393031323334353637383930313233343536373839c3a9",
+      "domain": "A",
+      "start": 1005,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        1010,
+        1012
+      ],
+      "both": [],
+      "anchored": [],
+      "all": [
+        [
+          1010,
+          1012
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b5c787b37667d2d5c787b31303030317d5d",
+      "text": "7fc3a9ed9fbfee8080efbfbff0908080",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          12,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b5c787b31303032357d2d5c787b32303137667d5d",
+      "text": "f09080a4f09080a5f0a085bff0a08680",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        4,
+        8
+      ],
+      "both": [],
+      "anchored": [],
+      "all": [
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "282861293f62292b",
+      "text": "616262",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        3,
+        2,
+        3,
+        0,
+        1
+      ],
+      "both": [
+        0,
+        3,
+        2,
+        3,
+        0,
+        1
+      ],
+      "anchored": [
+        0,
+        3,
+        2,
+        3,
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "28612a292a",
+      "text": "",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "both": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchored": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "28612a292a",
+      "text": "6161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "both": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "anchored": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "28612a297b322c337d",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "both": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "anchored": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f3c673e61297b307d",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "28613f297b302c347d3f",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "both": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "anchored": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "282861297b312c337d3f297b322c347d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "both": [
+        0,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "anchored": [
+        0,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "all": [
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f5529283f503c613e617b312c327d29612a3f",
+      "text": "6161616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        5,
+        0,
+        1
+      ],
+      "both": [
+        0,
+        5,
+        0,
+        1
+      ],
+      "anchored": [
+        0,
+        5,
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c737c5c767c5b5b3a73706163653a5d5d",
+      "text": "0b0920",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b5b3a5e6c6f7765723a5d5d5b5b3a70756e63743a5d5d",
+      "text": "4121617b305f",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b5b3a666f6f5d",
+      "text": "3a6f5b666f6f5d",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b412d5b3a64696769743a5d5d",
+      "text": "415d",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2
+      ],
+      "both": [
+        0,
+        2
+      ],
+      "anchored": [
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "617b30317d",
+      "text": "617b30317d616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        5
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        5
+      ],
+      "all": [
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "617b312c30327d",
+      "text": "617b312c30327d",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        7
+      ],
+      "both": [
+        0,
+        7
+      ],
+      "anchored": [
+        0,
+        7
+      ],
+      "all": [
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "617b2c787d",
+      "text": "617b2c787d",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        5
+      ],
+      "both": [
+        0,
+        5
+      ],
+      "anchored": [
+        0,
+        5
+      ],
+      "all": [
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "612a283f6d292a",
+      "text": "61616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        4
+      ],
+      "both": [
+        0,
+        4
+      ],
+      "anchored": [
+        0,
+        4
+      ],
+      "all": [
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f3a617b3530307d297b337d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f69296b",
+      "text": "6b4b736b",
+      "domain": "B",
+      "start": 0,
+      "policy": "sensitive",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f69295b5e6b5d",
+      "text": "4b6b61",
+      "domain": "B",
+      "start": 0,
+      "policy": "sensitive",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        2,
+        3
+      ],
+      "both": [],
+      "anchored": [],
+      "all": [
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f69296b",
+      "text": "4b",
+      "domain": "B",
+      "start": 0,
+      "policy": "sensitive",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [
+        0,
+        1
+      ],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f69295b5b3a5e75707065723a5d5d",
+      "text": "416130",
+      "domain": "B",
+      "start": 0,
+      "policy": "sensitive",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        2,
+        3
+      ],
+      "both": [],
+      "anchored": [],
+      "all": [
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "61283f2d693a6129",
+      "text": "41614141",
+      "domain": "B",
+      "start": 0,
+      "policy": "insensitive",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c7846462b",
+      "text": "ffff80",
+      "domain": "C",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c7846462b",
+      "text": "ffff",
+      "domain": "C",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2
+      ],
+      "both": [
+        0,
+        2
+      ],
+      "anchored": [
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "285b5e5c7830302d5c7837665d2a3f295c784646",
+      "text": "4180ff00ff",
+      "domain": "C",
+      "start": 1,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "both": [],
+      "anchored": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "all": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c622e",
+      "text": "6100ff61",
+      "domain": "C",
+      "start": 1,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        1,
+        2
+      ],
+      "both": [],
+      "anchored": [
+        1,
+        2
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c532b",
+      "text": "800b09ff",
+      "domain": "C",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        2
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        2
+      ],
+      "all": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c30",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c3037",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c333737",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c707b4c7d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c704c",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c504c",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b5c704c5d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c787b443830307d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b5c787b443830307d2d5c787b444646467d5d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5e2a",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c622b",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c7a2a",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "242a61",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c413f61",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f6d295e2b61",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "615c622a",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c51785c45",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "617b2c337d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f503c783e6129283f3c783e6229",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f29",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        0
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        0
+      ],
+      "all": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f692961",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        1
+      ],
+      "both": [],
+      "anchored": [
+        0,
+        1
+      ],
+      "all": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "617b337d",
+      "text": "616161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 2
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [
+        0,
+        3
+      ],
+      "both": [
+        0,
+        3
+      ],
+      "anchored": [
+        0,
+        3
+      ],
+      "all": [
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c787b3130307d",
+      "text": "616161",
+      "domain": "C",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": true,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5c31",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "612b2b",
+      "text": "6161",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f3c3d612962",
+      "text": "6162",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "5b7a2d615d",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "617b352c327d",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  },
+  {
+    "request": {
+      "pattern": "283f783a6129",
+      "text": "61",
+      "domain": "A",
+      "start": 0,
+      "policy": "disabled",
+      "repeat_limit": 0
+    },
+    "go": {
+      "ok": false,
+      "code": 0,
+      "captures": [],
+      "both": [],
+      "anchored": [],
+      "all": []
+    }
+  }
+]

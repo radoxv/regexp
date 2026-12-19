@@ -1,0 +1,67 @@
+name: CI
+
+'on':
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    uses: radoxv/.github/.github/workflows/v-library-ci.yml@5309d4f66dfa646bd35dd25fee7a138ee4770799 # v1.0.7
+    with:
+      v_deps: 'radoxv/base@v0.3.1:base,radoxv/memory@v0.3.2:memory'
+      run_ext_probe: true
+      run_lsan: true
+      run_tsan: true
+      run_vlint: true
+      run_bridge_provenance: true
+      run_windows: true
+
+  external-oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        gc: ['', '-gc none']
+        opt: ['', '-prod']
+    env:
+      V_C_ERROR_BUG_REPORT_DISABLED: '1'
+      GOTOOLCHAIN: local
+      VFLAGS: ${{ matrix.gc }} ${{ matrix.opt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@44694675825211faa026b3c33043df3e48a5fa00 # v6.0.0
+        with:
+          go-version-file: tools/oracle/go.mod
+          cache: false
+      - uses: radoxv/.github/actions/setup-v@5309d4f66dfa646bd35dd25fee7a138ee4770799 # v1.0.7
+        with:
+          version-file: .v-version
+      - name: Install pinned V dependencies
+        run: |
+          mkdir -p ~/.vmodules
+          git clone --depth 1 --branch v0.3.1 -- https://github.com/radoxv/base.git ~/.vmodules/base
+          git clone --depth 1 --branch v0.3.2 -- https://github.com/radoxv/memory.git ~/.vmodules/memory
+      - name: Compare Go results and deterministic fuzz cases
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [[ "$EVENT_NAME" == schedule ]]; then
+            make oracle ORACLE_FLAGS="--seed $RUN_ID --fuzz 12000"
+          else
+            make oracle
+          fi
