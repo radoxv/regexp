@@ -9,7 +9,7 @@ profile = "regexp-api@1"
 surface = "regexp"
 writes = []
 reads = []
-indirect = "unknown"
+indirect = "none"
 
 [bind]
 code = [
@@ -75,3 +75,9 @@ at = ["unit"]
 writes = []
 when.operation = "context"
 then.observed = "274011,274012,274010,0:1"
+
+[approval]
+behavior_ref = "dr2b:12667232011b"
+assurance_ref = "dr2a:d459a3011eb6"
+by = "Lukasz Radkiewicz"
+at = 2026-12-19T22:10:28Z

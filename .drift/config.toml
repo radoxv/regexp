@@ -10,3 +10,8 @@ pack = "core@1"
 approvers = ["Lukasz Radkiewicz"]
 proof = "verified"
 ignore = ["examples/**", "tools/**", ".github/**", "docs/**"]
+
+[approval]
+ref = "dr1:6f39bd2f9b4b"
+by = "Lukasz Radkiewicz"
+at = 2026-12-19T22:10:28Z
