@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: radoxv/.github/.github/workflows/v-library-ci.yml@5309d4f66dfa646bd35dd25fee7a138ee4770799 # v1.0.7
+    uses: radoxv/.github/.github/workflows/v-library-ci.yml@49acdb414bfdba30d96f7b89a9e6d61b663e7be6 # v1.0.9
     with:
       v_deps: 'radoxv/base@v0.3.1:base,radoxv/memory@v0.3.2:memory'
       run_ext_probe: true
@@ -47,7 +47,7 @@ jobs:
         with:
           go-version-file: tools/oracle/go.mod
           cache: false
-      - uses: radoxv/.github/actions/setup-v@5309d4f66dfa646bd35dd25fee7a138ee4770799 # v1.0.7
+      - uses: radoxv/.github/actions/setup-v@f00d65ace68751c96ff28cb0452db48d6d0a3da5 # v1.0.8
         with:
           version-file: .v-version
       - name: Install pinned V dependencies
