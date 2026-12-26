@@ -47,7 +47,7 @@ jobs:
         with:
           go-version-file: tools/oracle/go.mod
           cache: false
-      - uses: radoxv/.github/actions/setup-v@f00d65ace68751c96ff28cb0452db48d6d0a3da5 # v1.0.8
+      - uses: radoxv/.github/actions/setup-v@49acdb414bfdba30d96f7b89a9e6d61b663e7be6 # v1.0.9
         with:
           version-file: .v-version
       - name: Install pinned V dependencies
