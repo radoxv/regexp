@@ -4,7 +4,7 @@ import base.errors
 import memory
 import sync.stdatomic
 
-pub const version = '0.1.0'
+pub const version = '0.1.1'
 pub const err_invalid_syntax = 274001
 pub const err_unsupported_syntax = 274002
 pub const err_invalid_limits = 274003
