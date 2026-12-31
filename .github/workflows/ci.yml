@@ -19,6 +19,8 @@ jobs:
   ci:
     uses: radoxv/.github/.github/workflows/v-library-ci.yml@79a909b6d2b0af15d695a3b5e19743c71c96e43b # v1.0.10
     with:
+      vlint_version: '0.5.4'
+      vlint_sha256: '78d797ff0ac95bdd92301c141ac3b0fab6da3102a29d961db6ed0036ccf9bd96'
       v_deps: 'radoxv/base@v0.3.1:base,radoxv/memory@v0.3.2:memory'
       run_ext_probe: true
       run_lsan: true
