@@ -3,6 +3,10 @@ module regexp
 import base.context as bctx
 import memory
 
+#include <string.h>
+
+fn C.memchr(voidptr, i32, uint) voidptr
+
 struct WorkspaceLayout {
 	states int
 	slots  int
@@ -185,8 +189,9 @@ struct Execution {
 	ctx    &bctx.Context
 	limits ExecLimits
 mut:
-	steps u64
-	until u32
+	steps     u64
+	until     u32
+	non_ascii bool
 }
 
 fn new_execution(ctx &bctx.Context, limits ExecLimits) Execution {
@@ -211,6 +216,28 @@ fn (mut e Execution) step() ! {
 	if e.until == 0 {
 		e.until = e.limits.cancel_check_interval
 		e.poll()!
+	}
+}
+
+@[inline]
+fn (e Execution) batch_limit() u64 {
+	return min_u64(e.limits.max_work_steps - e.steps, u64(e.until))
+}
+
+fn (mut e Execution) charge(work u64) ! {
+	mut remaining := work
+	for remaining != 0 {
+		n := min_u64(remaining, e.batch_limit())
+		if n == 0 {
+			return rx_error(err_exec_limit)
+		}
+		e.steps += n
+		e.until -= u32(n)
+		remaining -= n
+		if e.until == 0 {
+			e.until = e.limits.cancel_check_interval
+			e.poll()!
+		}
 	}
 }
 
@@ -253,18 +280,39 @@ fn validate_execution(prog &Program, ws &Workspace, ctx &bctx.Context, data []u8
 	}
 }
 
+@[inline]
+fn load_word(ptr &u8) u64 {
+	mut word := u64(0)
+	unsafe { C.memcpy(&word, ptr, sizeof(u64)) }
+	return word
+}
+
 fn validate_haystack(data []u8, start int, mode EncodingMode, mut e Execution) ! {
 	if mode == .raw_bytes {
 		return
 	}
+	bytes := unsafe { &u8(data.data) }
 	mut pos := 0
 	for pos < data.len {
-		s := decode_utf8(data, pos)
-		for _ in 0 .. if s.width == 0 { 1 } else { s.width } {
-			e.step()!
+		end := pos + int(min_u64(u64(data.len - pos), e.batch_limit()))
+		mut run := pos
+		for end - run >= 8 && unsafe { load_word(bytes + run) } & u64(0x8080808080808080) == 0 {
+			run += 8
 		}
-		if s.width == 0 {
-			return rx_error(err_invalid_utf8)
+		if run != pos {
+			e.charge(u64(run - pos))!
+			pos = run
+			continue
+		}
+		s := decode_utf8(data, pos)
+		if s.width <= 1 {
+			e.step()!
+			if s.width == 0 {
+				return rx_error(err_invalid_utf8)
+			}
+		} else {
+			e.charge(u64(s.width))!
+			e.non_ascii = true
 		}
 		pos += s.width
 	}
@@ -390,6 +438,54 @@ fn (mut p Pike) closure(seed int, mut s SparseSet, mut e Execution) ! {
 	}
 }
 
+@[inline]
+fn (s &ProgramState) starts_with(b u8) bool {
+	return s.start_bytes[int(b) >> 6] & (u64(1) << (b & 63)) != 0
+}
+
+fn (s &ProgramState) skip_bytes(bytes &u8, len int) int {
+	if s.single_start_byte >= 0 {
+		hit := unsafe { &u8(C.memchr(bytes, i32(s.single_start_byte), uint(len))) }
+		return if hit == unsafe { nil } { len } else { unsafe { hit - bytes } }
+	}
+	mut n := 0
+	for n < len && !s.starts_with(unsafe { bytes[n] }) {
+		n++
+	}
+	return n
+}
+
+fn (mut p Pike) skip_starts(s &ProgramState, mut e Execution) ! {
+	cost := s.failed_start_steps + u64(p.slots) + if p.slots > 2 {
+		s.capture_restore_steps
+	} else {
+		0
+	}
+	for p.pos < p.data.len {
+		window := e.batch_limit()
+		if window == 0 {
+			return rx_error(err_exec_limit)
+		}
+		// Only scan offsets whose first step can precede the next poll or limit.
+		len := int(min_u64(u64(p.data.len - p.pos), 1 + (window - 1) / cost))
+		bytes := unsafe { &u8(p.data.data) + p.pos }
+		skipped := s.skip_bytes(bytes, len)
+		mut work := u64(skipped) * cost
+		if e.non_ascii {
+			for j in 0 .. skipped {
+				if continuation(unsafe { bytes[j] }) {
+					work -= cost - 1
+				}
+			}
+		}
+		e.charge(work)!
+		p.pos += skipped
+		if skipped < len {
+			return
+		}
+	}
+}
+
 fn pike_run(prog &Program, mut w WorkspaceState, data []u8, start int, anchor Anchor, capture bool, indexed bool, mut e Execution) !MatchResult {
 	mut p := Pike{
 		code:   prog.state.nfa
@@ -404,7 +500,13 @@ fn pike_run(prog &Program, mut w WorkspaceState, data []u8, start int, anchor An
 	mut active := 0
 	mut count := 0
 	mut found := false
+	skip_enabled := anchor == .none && !indexed && !prog.state.can_match_empty
+		&& !prog.state.has_start_assertion
 	for {
+		if skip_enabled && count == 0 && !found && p.pos < data.len
+			&& !prog.state.starts_with(data[p.pos]) {
+			p.skip_starts(prog.state, mut e)!
+		}
 		e.step()!
 		if indexed {
 			p.reachable = cursor_row(prog.state, mut w, data, p.pos, mut e)!

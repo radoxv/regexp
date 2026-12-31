@@ -316,10 +316,76 @@ fn validate_compile(opts CompileOptions, limits CompileLimits, size int) ! {
 	}
 }
 
-fn index_predecessors(code &Inst, count int, mut work CompileBudget) ! {
+fn push_start(code &Inst, pc int, head int) int {
+	// The predecessor links are not live yet. Reuse them to visit each PC once.
+	if unsafe { code[pc].link_other } != 0 {
+		return head
+	}
+	unsafe {
+		code[pc].link_other = 1
+		code[pc].link_out = head
+	}
+	return pc
+}
+
+fn (mut s ProgramState) index_start_bytes() {
+	code := s.nfa
+	mut head := push_start(code, s.entry, -1)
+	// The offset step and seed visit, then one visit per epsilon edge
+	// (including revisits), plus the fork pops and register restores.
+	s.failed_start_steps = 2
+	mut first := -1
+	mut multiple := false
+	for head >= 0 {
+		i := unsafe { code[head] }
+		head = i.link_out
+		match i.op {
+			.dead {}
+			.byte_range {
+				lo, hi := int(i.lo), int(i.hi)
+				for word in (lo >> 6) .. (hi >> 6) + 1 {
+					left := if word == lo >> 6 { max_u64 << (lo & 63) } else { max_u64 }
+					right := if word == hi >> 6 { max_u64 >> (63 - (hi & 63)) } else { max_u64 }
+					s.start_bytes[word] |= left & right
+				}
+				multiple = multiple || lo != hi || (first >= 0 && first != lo)
+				first = lo
+			}
+			.fork {
+				s.failed_start_steps += 3
+				head = push_start(code, i.other, head)
+				head = push_start(code, i.out, head)
+			}
+			.save {
+				s.failed_start_steps++
+				if i.slot < 2 {
+					s.failed_start_steps++
+				} else {
+					s.capture_restore_steps++
+				}
+				head = push_start(code, i.out, head)
+			}
+			.assertion {
+				s.has_start_assertion = true
+				head = push_start(code, i.out, head)
+			}
+			.accept {
+				s.can_match_empty = true
+			}
+		}
+	}
+	if !multiple {
+		s.single_start_byte = first
+	}
+}
+
+fn index_predecessors(code &Inst, count int) {
 	for pc in 0 .. count {
-		work.spend(1)!
 		inst := unsafe { code[pc] }
+		unsafe {
+			code[pc].link_out = 0
+			code[pc].link_other = 0
+		}
 		if inst.op in [.fork, .save, .assertion] {
 			unsafe {
 				code[pc].link_out = code[inst.out].incoming
@@ -422,8 +488,11 @@ pub fn compile(pattern string, opts CompileOptions, limits CompileLimits) !Progr
 	finish := lower.emit(Inst{ op: .save, slot: 1, out: accept }, mut p.work)!
 	entry := lower.lower(root, finish, mut p)!
 	state.entry = lower.emit(Inst{ op: .save, slot: 0, out: entry }, mut p.work)!
-	index_predecessors(code, count, mut p.work)!
 	state.nfa = code
+	// Reserve the per-instruction indexing work before traversing the NFA.
+	p.work.spend(u64(count))!
+	state.index_start_bytes()
+	index_predecessors(code, count)
 	if p.name_count > 0 {
 		state.names = allocate_buffer[GroupName](p.name_count)!
 		state.name_bytes = allocate_buffer[u8](p.name_bytes)!

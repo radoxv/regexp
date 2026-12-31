@@ -127,14 +127,20 @@ struct GroupName {
 
 struct ProgramState {
 mut:
-	id         u64
-	entry      int
-	captures   int
-	opts       CompileOptions
-	code       memory.Buffer[Inst]
-	names      memory.Buffer[GroupName]
-	name_bytes memory.Buffer[u8]
-	nfa        &Inst = unsafe { nil }
+	id                    u64
+	entry                 int
+	captures              int
+	opts                  CompileOptions
+	code                  memory.Buffer[Inst]
+	names                 memory.Buffer[GroupName]
+	name_bytes            memory.Buffer[u8]
+	nfa                   &Inst = unsafe { nil }
+	start_bytes           [4]u64
+	single_start_byte     int = -1
+	can_match_empty       bool
+	has_start_assertion   bool
+	failed_start_steps    u64
+	capture_restore_steps u64
 }
 
 // Program is an immutable, single-owner handle. Do not copy ownership.
