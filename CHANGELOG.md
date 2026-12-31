@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- **Tooling:** enable all 96 `gc-none-v053` lint rules, pin DRIFT CLI `0.19.0`, and update shared CI, release, and V setup to `v1.0.10`.
+
 ## 0.1.0
 
 - Add a bounded, pure-V RE2 subset with strict UTF-8, raw bytes, ASCII folding,
