@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- **Tooling:** enable all 96 `gc-none-v053` lint rules, pin DRIFT CLI `0.19.0`, and update shared CI, release, and V setup to `v1.0.10`.
+- **Tooling:** enable all 96 `gc-none-v053` lint rules, pin DRIFT CLI `0.19.0`, and update shared CI, release, and V setup to `v1.0.11`, using the shared vlint pin.
 
 ## 0.1.0
 
