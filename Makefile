@@ -14,7 +14,9 @@ VMODULES_PATH := $(VMOD_ROOT):$(shell dirname '$(CURDIR)'):$(HOME)/.vmodules
 TESTS := $(wildcard *_test.v)
 ORACLE_FLAGS ?=
 
-.PHONY: vmod-shim test fmt vet lsan tsan ext-probe lint check-imports check-docs \
+COVERAGE_FILES := compiler.v cursor.v hir.v pikevm.v regexp.v syntax.v utf8.v utf8range.v
+
+.PHONY: vmod-shim test coverage fmt vet lsan tsan ext-probe lint check-imports check-docs \
 	oracle windows-check drift-check drift-bridge drift-gate bridge-provenance check check-ci package clean
 
 vmod-shim:
@@ -24,6 +26,15 @@ vmod-shim:
 test: vmod-shim
 	V='$(V)' VMODULES='$(VMODULES_PATH)' python3 tools/test.py
 	V='$(V)' VMODULES='$(VMODULES_PATH)' python3 tools/oracle/test_regexp_oracle.py
+
+coverage: vmod-shim
+	rm -rf -- .build/cover
+	mkdir -p .build/cover
+	V_C_ERROR_BUG_REPORT_DISABLED=1 VMODULES='$(VMODULES_PATH)' '$(V)' -coverage .build/cover test $(TESTS)
+	'$(V)' cover --json .build/cover/report.json .build/cover
+	@expected=(); for file in $(COVERAGE_FILES); do \
+		path=$$(realpath -e -- "$$file"); expected+=(--expect "$$path"); \
+	done; python3 tools/check_v_coverage.py .build/cover/report.json --fail-under 70 "$${expected[@]}"
 
 fmt:
 	'$(V)' fmt -verify $(wildcard *.v) examples tools/oracle/v_runner tools/drift/tests
