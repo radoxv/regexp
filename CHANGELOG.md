@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## 0.1.1
+
 - Speed up unanchored searches and ASCII UTF-8 validation without changing match results or charged execution steps.
 
 - Add a fail-closed Linux CI gate requiring 70% line coverage per instrumented library source file.
